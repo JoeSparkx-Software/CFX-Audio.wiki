@@ -1,0 +1,1 @@
+CFX Audio · JoeSparkx Software · [AGPL-3.0-or-later](https://github.com/JoeSparkx-Software/CFX-Audio/blob/main/LICENSE) · [Project website](https://joesparkx-software.github.io/cfx-audio/) · [Report a problem](https://github.com/JoeSparkx-Software/CFX-Audio/issues)
